@@ -6,7 +6,6 @@ COPY . .
 
 RUN go mod download
 
-# thanks man! https://github.com/vishnubob/wait-for-it
 COPY initialise/wait-for-it.sh /usr/src/local/wait-for-it.sh
 RUN chmod +x /usr/src/local/wait-for-it.sh 
 
